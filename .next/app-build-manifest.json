@@ -1,0 +1,26 @@
+{
+  "pages": {
+    "/premium/page": [
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_contexts_c35fef4a._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_components_3218ac4a._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_21dc9911._.js",
+      "static/chunks/05143_1022e2e7._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_app_globals_8b3d7bd1.css",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_app_layout_tsx_f3749e8a._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_d0dc60ed._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_app_not-found_tsx_b2360968._.js",
+      "static/chunks/05143_next_dist_client_components_builtin_global-error_b2360968.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_96e24180._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_src_app_premium_page_tsx_b2360968._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_992b09ff._.js",
+      "static/chunks/05143_next_dist_compiled_react-dom_fe6be196._.js",
+      "static/chunks/05143_next_dist_compiled_next-devtools_index_058695d4.js",
+      "static/chunks/05143_next_dist_compiled_b22a6b84._.js",
+      "static/chunks/05143_next_dist_client_851a0128._.js",
+      "static/chunks/05143_next_dist_c8f339d8._.js",
+      "static/chunks/05143_@swc_helpers_cjs_a55a2307._.js",
+      "static/chunks/Desktop_Nueva carpeta_leakhub-main_a0ff3932._.js",
+      "static/chunks/turbopack-Desktop_Nueva carpeta_leakhub-main_e9aebcb3._.js"
+    ]
+  }
+}
