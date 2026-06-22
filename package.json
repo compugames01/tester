@@ -21,7 +21,7 @@
     "cors": "^2.8.5",
     "dotenv": "^16.3.0",
     "emailvalid": "^1.0.4",
-    "ethers": "^6.15.0",
+    "ethers": "^6.17.0",
     "fs": "^0.0.1-security",
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
